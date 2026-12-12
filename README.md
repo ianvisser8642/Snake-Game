@@ -1,7 +1,7 @@
 # Snake-Game
 First in my series of games that I am building from scratch with  no game engine
 
-Coded in C++ this is a single file game where I use win32 to create a window and draw on it
+Coded in C++ this is a single file game where I use the win32 API to create a window and draw on it
 
 Commands to generate new exe files after changes to main.cpp:
 cd src //correct directory
