@@ -204,7 +204,7 @@ int main(){
         //Set up the game clock and define the length of each tick
         auto currentTime=std::chrono::steady_clock::now();
         auto elapsedTime=currentTime-startTime;
-        if(elapsedTime>=std::chrono::milliseconds(300)){
+        if(elapsedTime>=std::chrono::milliseconds(100)){
 
             //Save the current player position to the path vector
             for(int i=static_cast<int>(player.path.size())-1;i>0;i--){
