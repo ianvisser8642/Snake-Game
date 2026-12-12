@@ -188,7 +188,7 @@ bool messageHandler(){
 //Main function
 int main(){
     
-    //import the HWND handle
+    //Import the HWND handle
     HWND hwnd=windowBuilder();
 
     //Set the initial size of the player path vector
